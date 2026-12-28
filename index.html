@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>sodown — Privacy Policy | سياسة الخصوصية</title>
+  <style>
+    :root {
+      --bg: #0a0f11;
+      --surface: #131c1f;
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #e9f2f0;
+      --muted: #9db3af;
+      --accent: #2dd4bf;
+      --accent-dark: #14b8a6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Cairo", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.75rem;
+      letter-spacing: 0.3px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(20, 184, 166, 0.14);
+      color: var(--accent);
+      font-size: 0.85rem;
+      border: 1px solid rgba(45, 212, 191, 0.25);
+    }
+    .lang-toggle {
+      display: flex;
+      gap: 8px;
+    }
+    .lang-toggle button {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 8px 16px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .lang-toggle button.active {
+      background: var(--accent-dark);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.15rem;
+      color: var(--accent);
+    }
+    p, li {
+      color: var(--text);
+      margin: 8px 0;
+    }
+    .muted { color: var(--muted); font-size: 0.92rem; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    ul { padding-inline-start: 20px; }
+    .hidden { display: none; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>sodown</h1>
+        <span class="badge">com.median.sodown</span>
+      </div>
+      <div class="lang-toggle">
+        <button id="btn-ar" class="active" type="button" onclick="setLang('ar')">العربية</button>
+        <button id="btn-en" type="button" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- Arabic -->
+    <main id="section-ar" dir="rtl">
+      <div class="card">
+        <h2>سياسة الخصوصية</h2>
+        <p class="muted">آخر تحديث: 28 ديسمبر 2026</p>
+        <p>توضح هذه السياسة كيف يتعامل تطبيق <strong>sodown</strong> (المطوَّر من قِبل أنس الصبري) مع بياناتك عند استخدام التطبيق على أجهزة أندرويد.</p>
+      </div>
+
+      <div class="card">
+        <h2>1. البيانات التي يعالجها التطبيق</h2>
+        <ul>
+          <li>لا يتطلب التطبيق إنشاء حساب أو تسجيل دخول.</li>
+          <li>الروابط التي تلصقها أو تشاركها مع التطبيق تُعالَج <strong>مباشرة على جهازك</strong> لجلب الوسائط العامة وحفظها في الاستوديو.</li>
+          <li>سجل التحميلات والإعدادات (مثل اللغة والجودة المفضلة) يُخزَّن محلياً على جهازك فقط عبر <code>SharedPreferences</code> ويمكنك مسحه في أي وقت من داخل التطبيق.</li>
+          <li>لا يرفع المطور روابطك أو ملفاتك إلى أي خادم خاص به.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>2. الإعلانات وخدمات الطرف الثالث (Google AdMob)</h2>
+        <p>يستخدم التطبيق خدمة <strong>Google Mobile Ads (AdMob)</strong> لعرض إعلانات غير مزعجة (بانر وإعلان بيني بمهلة تهدئة). قد تقوم Google بجمع أو مشاركة البيانات التالية وفق سياساتها:</p>
+        <ul>
+          <li>معرّفات الجهاز أو المعرّفات الأخرى (مثل معرّف الإعلانات Android Advertising ID).</li>
+          <li>بيانات التفاعل مع الإعلانات والأداء والتشخيص.</li>
+          <li>الموقع التقريبي المستنتج من عنوان IP لتقديم إعلانات مناسبة ومكافحة الاحتيال.</li>
+        </ul>
+        <p>يمكنك الاطلاع على سياسة خصوصية Google من هنا: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</p>
+        <p>للمستخدمين في المنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا، يوفّر التطبيق نموذج موافقة <strong>Google UMP</strong> مع خيار <strong>«خيارات الخصوصية والإعلانات»</strong> داخل الإعدادات لتعديل موافقتك في أي وقت.</p>
+      </div>
+
+      <div class="card">
+        <h2>3. الصلاحيات المستخدمة</h2>
+        <ul>
+          <li><strong>الإنترنت (<code>INTERNET</code>):</strong> لتحليل الروابط العامة وتحميل الوسائط وعرض الإعلانات.</li>
+          <li><strong>التخزين (Android 9 وما قبله فقط):</strong> تُطلب صلاحية <code>WRITE_EXTERNAL_STORAGE</code> فقط على الإصدارات القديمة. على Android 10 فأحدث، تُحفظ الملفات مباشرة في ألبوم <code>sodown</code> عبر MediaStore بدون طلب إذن قراءة صورك أو فيديوهاتك.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>4. حذف البيانات والتحكم بها</h2>
+        <ul>
+          <li>لمسح السجل: افتح تبويب <strong>السجل</strong> واضغط أيقونة المسح.</li>
+          <li>لإزالة كل البيانات المحلية: امسح بيانات التطبيق من إعدادات أندرويد أو احذف التطبيق.</li>
+          <li>لإعادة ضبط معرّف الإعلانات أو إيقاف التخصيص: من إعدادات أندرويد ← الخصوصية ← الإعلانات.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>5. المحتوى والمنصات المدعومة</h2>
+        <p>التطبيق أداة مساعدة لحفظ المحتوى العام فقط، ولا يدعم نسخة Google Play التحميل من YouTube التزاماً بسياسات المتجر. يتحمل المستخدم مسؤولية احترام حقوق النشر وشروط المنصات التي يستخدمها.</p>
+      </div>
+
+      <div class="card">
+        <h2>6. خصوصية الأطفال والتواصل</h2>
+        <p>التطبيق غير موجّه للأطفال دون سن 13 عاماً ولا يجمع بيانات شخصية منهم عن قصد. لأي استفسار حول الخصوصية يمكنك التواصل عبر الموقع الرسمي للمطور: <a href="https://anasalsabri.org" target="_blank" rel="noopener">anasalsabri.org</a>.</p>
+      </div>
+    </main>
+
+    <!-- English -->
+    <main id="section-en" dir="ltr" class="hidden">
+      <div class="card">
+        <h2>Privacy Policy</h2>
+        <p class="muted">Last updated: December 28, 2026</p>
+        <p>This Privacy Policy explains how <strong>sodown</strong> (developed by Anas Alsabri) handles information when you use the Android app.</p>
+      </div>
+
+      <div class="card">
+        <h2>1. Data Processed by the App</h2>
+        <ul>
+          <li>No account or sign-in is required to use sodown.</li>
+          <li>Links you paste or share into the app are processed <strong>directly on your device</strong> to fetch publicly accessible media and save it to your gallery.</li>
+          <li>Your download history and preferences (such as language and preferred quality) are stored strictly locally on your device using <code>SharedPreferences</code> and can be cleared anytime.</li>
+          <li>The developer does not upload your links or downloaded media to any developer-owned server.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>2. Advertising &amp; Third-Party Services (Google AdMob)</h2>
+        <p>The app displays ads via <strong>Google Mobile Ads (AdMob)</strong> (banner and cooldown-limited interstitial ads). Google may collect or share the following data under its policies:</p>
+        <ul>
+          <li>Device or other IDs (such as the Android Advertising ID).</li>
+          <li>Ad interaction, performance, and diagnostic data.</li>
+          <li>Approximate location inferred from IP address for ad delivery and fraud prevention.</li>
+        </ul>
+        <p>Learn more in Google's Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</p>
+        <p>For users in the EEA, UK, and Switzerland, the app integrates <strong>Google UMP</strong> consent management and displays a <strong>Privacy &amp; ad options</strong> setting so you can update your choice anytime.</p>
+      </div>
+
+      <div class="card">
+        <h2>3. Permissions</h2>
+        <ul>
+          <li><strong>Internet (<code>INTERNET</code>):</strong> Used to resolve public links, download media, and load ads.</li>
+          <li><strong>Legacy Storage (Android 9 and below only):</strong> <code>WRITE_EXTERNAL_STORAGE</code> is requested only on older Android versions. On Android 10+, files are saved into the <code>sodown</code> album via MediaStore without requesting photo/video read permissions.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>4. Data Deletion &amp; User Control</h2>
+        <ul>
+          <li>Clear history anytime from the <strong>History</strong> tab inside the app.</li>
+          <li>Clear all local app data via Android App Settings or uninstall the app.</li>
+          <li>Reset or delete your Advertising ID from Android Settings → Privacy → Ads.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>5. Content &amp; Supported Platforms</h2>
+        <p>sodown is intended for saving publicly available media only. To comply with Google Play policy, the Play Store version does not support YouTube downloads. Users are responsible for respecting copyright and platform terms.</p>
+      </div>
+
+      <div class="card">
+        <h2>6. Children's Privacy &amp; Contact</h2>
+        <p>This app is not directed to children under 13 and does not knowingly collect personal information from them. For privacy questions, contact the developer at <a href="https://anasalsabri.org" target="_blank" rel="noopener">anasalsabri.org</a>.</p>
+      </div>
+    </main>
+
+    <footer>
+      © 2026 sodown · Anas Alsabri · <a href="https://anasalsabri.org" target="_blank" rel="noopener">anasalsabri.org</a>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      const isAr = lang === 'ar';
+      document.documentElement.lang = isAr ? 'ar' : 'en';
+      document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+      document.getElementById('section-ar').classList.toggle('hidden', !isAr);
+      document.getElementById('section-en').classList.toggle('hidden', isAr);
+      document.getElementById('btn-ar').classList.toggle('active', isAr);
+      document.getElementById('btn-en').classList.toggle('active', !isAr);
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('en')) setLang('en');
+  </script>
+</body>
+</html>
